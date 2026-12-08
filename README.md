@@ -23,4 +23,4 @@ Hands-on networking and systems labs built and documented as a portfolio: Cisco 
 
 ## About
 
-Built by Álvaro Monteiro as part of the CET in Information Systems Technologies and Programming (CINEL). Some labs start from course exercises and are corrected, completed and documented by me; the others are built from scratch.
+Built by Álvaro Monteiro as part of the CET in Information Systems Technologies and Programming (CINEL).
