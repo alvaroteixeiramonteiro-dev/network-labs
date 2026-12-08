@@ -127,8 +127,9 @@ ssh -l admin 172.17.8.97           ! from the management laptop only
 - The management port on SW-CENTRAL (Fa0/6) has no Port Security.
 - There are no ACLs between user VLANs and no NAT; the lab focuses on Layer 2 hardening.
 - VTP is convenient but a known risk in production (a switch with a higher revision number can overwrite the VLAN database); transparent mode is often preferred.
+- The VTP password (`cisco`) and the SSH/enable credentials are lab values. Real passwords must never be committed; the hashes in `configs/` were removed on purpose.
 
-## Repository layout
+## Lab layout
 
 ```
 .
@@ -137,7 +138,7 @@ ssh -l admin 172.17.8.97           ! from the management laptop only
 └── docs/           screenshots and verification evidence
 ```
 
-The Packet Tracer file (`.pkt`) can be added once it is confirmed that publishing it is fine.
+The Packet Tracer file (`.pkt`) is not published: it can be added once it is confirmed that publishing it is fine.
 
 ## Skills practised
 
